@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html>
+<head>
+  <title>IRCTC Registration Form (HTML Only)</title>
+</head>
+<body>
+  <h2>Individual Registration</h2>
+  <form>
+
+    <!-- Login Details -->
+    <fieldset>
+      <legend>Login Details</legend>
+      User ID: <input type="text" name="userid" required><br><br>
+      Password: <input type="password" name="password" required><br><br>
+      Confirm Password: <input type="password" name="confirmpassword" required><br><br>
+      Security Question:
+      <select name="sec_question">
+        <option value="">--Select--</option>
+        <option value="pet">What is your pet name?</option>
+        <option value="school">Your first school name?</option>
+      </select><br><br>
+      Security Answer: <input type="text" name="sec_answer" required><br><br>
+      Preferred Language:
+      <select name="language">
+        <option>English</option>
+        <option>Hindi</option>
+      </select>
+    </fieldset>
+
+    <!-- Personal Details -->
+    <fieldset>
+      <legend>Personal Details</legend>
+      First Name: <input type="text" name="fname" required><br><br>
+      Middle Name: <input type="text" name="mname"><br><br>
+      Last Name: <input type="text" name="lname" required><br><br>
+      Gender:
+      <input type="radio" name="gender" value="male"> Male
+      <input type="radio" name="gender" value="female"> Female<br><br>
+      Marital Status:
+      <input type="radio" name="marital" value="married"> Married
+      <input type="radio" name="marital" value="unmarried"> Unmarried<br><br>
+      Date of Birth: 
+      <input type="date" name="dob"><br><br>
+      Aadhaar No: <input type="text" name="aadhaar"><br><br>
+      PAN No: <input type="text" name="pan"><br><br>
+      Email: <input type="email" name="email" required><br><br>
+      Mobile: <input type="tel" name="mobile" required><br><br>
+      Nationality: 
+      <select name="nationality">
+        <option>India</option>
+        <option>Other</option>
+      </select>
+    </fieldset>
+
+    <!-- Residential Address -->
+    <fieldset>
+      <legend>Residential Address</legend>
+      Flat/Door/Block No: <input type="text" name="flat"><br><br>
+      Street: <input type="text" name="street"><br><br>
+      Area/Locality: <input type="text" name="area"><br><br>
+      Country:
+      <select name="country">
+        <option>India</option>
+        <option>Other</option>
+      </select><br><br>
+      Pincode: <input type="text" name="pincode"><br><br>
+      State: <input type="text" name="state"><br><br>
+      City/Town: <input type="text" name="city"><br><br>
+      Post Office: <input type="text" name="postoffice"><br><br>
+      Phone: <input type="tel" name="phone"><br><br>
+    </fieldset>
+
+    <!-- Captcha -->
+    <fieldset>
+      <legend>Verification</legend>
+      Enter Captcha: <input type="text" name="captcha" required>
+      <b> YAD9K </b>
+    </fieldset>
+
+    <!-- Options -->
+    <fieldset>
+      <legend>Subscriptions</legend>
+      Subscribe to Newsletter? 
+      <input type="radio" name="newsletter" value="yes"> Yes
+      <input type="radio" name="newsletter" value="no" checked> No<br><br>
+
+      Commercial Promotions?
+      <input type="radio" name="promotions" value="yes"> Yes
+      <input type="radio" name="promotions" value="no" checked> No<br><br>
+    </fieldset>
+
+    <!-- Submit -->
+    <input type="submit" value="Submit Registration Form">
+  </form>
+</body>
+</html>
+
+</body>
+</html>
